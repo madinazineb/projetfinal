@@ -1,0 +1,193 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #faf9f6;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #f5f5dc; 
+  color: #2f4f4f; 
+}
+
+header h1 {
+  margin-bottom: 5px;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2f4f4f;
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links li a:hover {
+  text-decoration: underline;
+}
+
+
+.burger {
+  display: none;
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #2f4f4f;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  .nav-links.nav-active {
+    display: flex;
+  }
+
+  .burger {
+    display: block;
+  }
+}
+
+
+.category-section {
+  padding: 30px;
+}
+
+.category-section h2 {
+  margin-bottom: 15px;
+  color: #2f4f4f;
+}
+
+.book-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.book {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 220px;
+  text-align: center;
+}
+
+.book img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.review {
+  font-style: italic;
+  font-size: 14px;
+  color: #666;
+}
+
+
+.order {
+  padding: 30px;
+  background: #f5f5dc;
+}
+
+.order form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: auto;
+}
+
+.order input, .order select, .order button {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.order button {
+  background: #2f4f4f;
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+.order button:hover {
+  background: #3b6f6f;
+}
+
+.footer {
+  background: #2f4f4f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.footer a {
+  color: #f5f5dc; 
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.social-icons {
+  margin: 15px 0;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+.social-icons svg {
+  width: 30px;
+  height: 30px;
+  fill: white;
+  transition: 0.3s;
+}
+
+.social-icons a:hover svg {
+  fill: #f5f5dc; 
+}
